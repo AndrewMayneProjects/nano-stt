@@ -860,7 +860,7 @@ function controls(){
   const locked=!!(mic||waiting||working),sample=clip>=0;
   for(const k of ['prev','nextBtn','switchAudio','upload','cosette','browse','run'])$(k).disabled=locked;
   $('trytitle').textContent=sample?sampleHeading:'Compare a recording';
-  $('switchAudio').querySelector('span').textContent=sample?'Record or open a file':'Back to examples';
+  $('switchAudio').querySelector('span').textContent=sample?'Record or open a file':'Listen to examples';
   icon('switchAudio',sample?'mic':'list');
   $('direction').textContent=sample?sampleDirection:
     answers?'Enter what you said below to highlight any errors.':
@@ -1009,7 +1009,9 @@ $('browse').onclick=()=>{
   clipRows[clip].button.scrollIntoView({block:'nearest',behavior:'instant'});
 };
 $('clipSearch').oninput=filterClips;
-example(0,false);
+// The README opens the recorder without requesting microphone permission on load.
+if(new URLSearchParams(location.search).get('try')==='1')loadTake(null,'');
+else example(0,false);
 async function openAudio(file,label){
   if(!file||mic||working||waiting)return;
   halt();notice('Opening audio…');working=true;controls();

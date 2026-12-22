@@ -1,18 +1,20 @@
 # Nano STT
 
+**[Try it in a browser](https://andrewmayneprojects.github.io/nano-stt/?try=1)** · [Listen to examples](https://andrewmayneprojects.github.io/nano-stt/) · [Download the apps](https://andrewmayneprojects.github.io/nano-stt/#files)
+
 We wanted to see how small we could make a useful English speech-to-text model. We used GPT-6.3 Astra in persistent mode to run a series of experiments, starting with [AuroraASR-1M](https://huggingface.co/AuroraAI-Research/AuroraASR-1M) by AuroraAI Research.
 
 Aurora's 8-bit weights alone take up 1,056,232 bytes. Could we fit an entire browser app into 500,000 bytes and improve recognition accuracy?
 
 ## What we found
 
-[Nano STT 500K](apps/Nano-STT-500K.html) fits in a single **499,861-byte HTML file**. It transcribes microphone recordings and audio files offline. On the same 2,703 LibriSpeech dev-clean recordings, it made **38.9% fewer word errors** than Aurora INT8 with its published decoder.
+Nano STT 500K fits in a single **499,861-byte HTML file**. It transcribes microphone recordings and audio files offline. On the same 2,703 LibriSpeech dev-clean recordings, it made **38.9% fewer word errors** than Aurora INT8 with its published decoder.
 
 | Recognizer | File size | Word errors | Word error rate |
 |---|---:|---:|---:|
 | AuroraASR-1M INT8, standard decoder | 1,056,232 bytes of weights | 6,189 | 11.29% |
-| [Nano STT 500K](apps/Nano-STT-500K.html) | 499,861 bytes for the app | 3,784 | 6.91% |
-| [Nano STT 1M](apps/Nano-STT-1M.html) | 999,147 bytes for the app | 2,675 | 4.88% |
+| Nano STT 500K | 499,861 bytes for the app | 3,784 | 6.91% |
+| Nano STT 1M | 999,147 bytes for the app | 2,675 | 4.88% |
 
 We also built the 1 MB version to see what a larger language model could do. Both Nano STT results use full search. We scored all three systems against the same 54,798 English-normalized words from 40 readers. We used dev-clean to select builds.
 
@@ -54,21 +56,21 @@ We trained our own **176,896-parameter Transformer** using a larger language mod
 
 These sizes describe the downloaded file. The recognizer uses additional memory while running. [Build details and both size breakdowns](BUILD.md)
 
-## Try it in a browser
+## [Try it in a browser](https://andrewmayneprojects.github.io/nano-stt/?try=1)
 
-1. Open [Nano STT 500K](apps/Nano-STT-500K.html) or [Nano STT 1M](apps/Nano-STT-1M.html) on GitHub and select **Download raw file**.
-2. Open the downloaded HTML file in a browser with WebAssembly SIMD support.
-3. Choose **Open audio** or **Record**. You can edit the transcript and save it before closing the tab.
-
-The HTML contains binary data, so resaving it in a text editor can corrupt the model. If your browser blocks microphone access for local files, open a recording or use the [local server](#local-server).
+Choose **Record** or **Choose audio file**, then select **Transcribe**. The 500 KB and 1 MB apps transcribe the same recording. If you enter the words you said, the page highlights any differences.
 
 ### Listen to the examples
 
-Open [docs/index.html](docs/index.html) from a downloaded copy of the repository. It includes 48 recordings. In the first one, the speaker says “she was in mourning.” The 500K app transcribes the last word as “morning.”
+[Play one of 48 recordings](https://andrewmayneprojects.github.io/nano-stt/) and compare the saved transcripts. In the first one, the speaker says “she was in mourning.” The 500K app transcribes the last word as “morning.”
 
 ![Both transcripts for the clip ending in “she was in mourning”](results/comparison.png)
 
-The examples replay saved transcripts. Choose **Record or open a file** and **Transcribe** to run both recognizers on your own audio. The optional reference text is used only for scoring.
+### Use an app offline
+
+[Download the 500 KB or 1 MB app](https://andrewmayneprojects.github.io/nano-stt/#files). Open the downloaded HTML file in a browser with WebAssembly SIMD support. Choose **Open audio** or **Record**. You can edit the transcript and save it before closing the tab.
+
+The HTML contains binary data, so resaving it in a text editor can corrupt the model. If your browser blocks microphone access for local files, open a recording or use the [local server](#local-server).
 
 ### Local server
 
