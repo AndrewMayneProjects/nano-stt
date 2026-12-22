@@ -138,11 +138,11 @@ function paintWave(){
     peaks=peaks.map(v=>Math.pow(v/top,.66));
   }
   g.globalAlpha=1;g.clearRect(0,0,w,h);g.lineCap='round';g.lineWidth=d*2.1;
-  const played=g.createLinearGradient(0,0,w,0);
-  played.addColorStop(0,'#64eafa');played.addColorStop(.6,'#a298ff');played.addColorStop(1,'#ff92cc');
+  const style=getComputedStyle($('wave'));
+  const played=style.getPropertyValue('--accent'),unplayed=style.getPropertyValue('--paper');
   for(let i=0;i<n;i++){
     let y=Math.max(.4*d,peaks[i]*h*.45),x=(i+.5)*w/n;
-    g.globalAlpha=progress>0&&i/n>=progress?.42:1;g.strokeStyle=played;
+    g.strokeStyle=i/n<progress?played:unplayed;
     g.beginPath();g.moveTo(x,h/2-y);g.lineTo(x,h/2+y);g.stroke();
   }
 }

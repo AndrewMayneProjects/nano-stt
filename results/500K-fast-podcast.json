@@ -1,0 +1,109 @@
+{
+  "source": "Weird Things episode 26440, MP3 in R2",
+  "bytes": 99995098,
+  "duration_seconds": 4166.16,
+  "mode": "Nano STT 500K, fast (preview)",
+  "model": {
+    "worker.js": "b6c47b41bffaaca325134507b9847f883c20e1e489e17016322e1149acfcf5d4",
+    "http.js": "e6bfb9129e90726eddcd1ec6a52bcc1fb2e40cd15cc7fa2e9e37ec47795c16a6",
+    "assets/recognizer.js": "5d47fbf407d1a14cf5214c19a3a4a8aa6948fb6549e1ce085b5d4a6dc40b7b56",
+    "assets/worker.wasm": "70e4e68f210362e5a8a21bafa1a84cbd126112a80726950ee4dbe6e4babd71cc",
+    "assets/model.bin": "7b284bf7673a7b70d9b9ef335ee04a6abdfaaaa9185c7224e79be501a3a093ec"
+  },
+  "wall_seconds": 27.616853,
+  "started_utc": "2026-12-22T17:42:40.343896+00:00",
+  "end_utc": "2026-12-22T17:43:07.960749+00:00",
+  "speed": 150.855711184761,
+  "parallel": 20,
+  "sections": 496,
+  "frames": 173590,
+  "verified_joins": 495,
+  "empty_sections": 0,
+  "matches_full_audio": true,
+  "attempts": {
+    "404": 2,
+    "503": 12,
+    "200": 496
+  },
+  "request_count": 508,
+  "r2_reads": 508,
+  "worker_cpu_seconds": {
+    "reader": 24.639313,
+    "model": 258.040517
+  },
+  "rates_per_million_usd": {
+    "cpu_ms": 0.02,
+    "request": 0.3,
+    "r2": 0.36
+  },
+  "cpu_usd": 0.005653596600000001,
+  "requests_usd": 0.00015240000000000002,
+  "r2_usd": 0.00018287999999999998,
+  "episode_usd": 0.0059888766,
+  "hourly_usd": 0.005175018664669625,
+  "hourly_adjusted_usd": 0.0052016365207175315,
+  "cost_reduction_pct": 86.03748764647331,
+  "full_hourly_usd": 0.037063664,
+  "full_seconds": 224.916546,
+  "quality": {
+    "ref": "Machine transcript of Weird Things 26440, normalized with Whisper EnglishTextNormalizer",
+    "full": {
+      "referenceWords": 13247,
+      "outputWords": 12636,
+      "edits": 5205,
+      "disagreementPct": 39.29191515060013,
+      "replace": 3406,
+      "insert": 594,
+      "delete": 1205
+    },
+    "fast": {
+      "referenceWords": 13247,
+      "outputWords": 12650,
+      "edits": 5394,
+      "disagreementPct": 40.71865327998792,
+      "replace": 3577,
+      "insert": 610,
+      "delete": 1207
+    },
+    "fastVsFull": {
+      "referenceWords": 12636,
+      "outputWords": 12650,
+      "edits": 1659,
+      "disagreementPct": 13.129154795821462,
+      "replace": 1133,
+      "delete": 256,
+      "insert": 270
+    },
+    "matchingSections": 81,
+    "transcriptSHA256": "f927221b883774adc6d17e5e44628ae30515d2b05f1e7105fb85669b45ed5e5f",
+    "extraEdits": 189,
+    "differencePoints": 1.4267381293877859,
+    "relativeEditChangePct": 3.6311239193083575,
+    "librispeechDevClean": {
+      "full": {
+        "Clips": 2703,
+        "Words": 54798,
+        "Edits": 3784,
+        "Substitutions": 2986,
+        "Deletions": 420,
+        "Insertions": 378,
+        "Literal words": 54402,
+        "Literal errors": 3780,
+        "normalizedWer": 6.905361509544144,
+        "literalWer": 6.948273960516158
+      },
+      "preview": {
+        "Clips": 2703,
+        "Words": 54798,
+        "Edits": 4097,
+        "Substitutions": 3220,
+        "Deletions": 453,
+        "Insertions": 424,
+        "Literal words": 54402,
+        "Literal errors": 4081,
+        "normalizedWer": 7.4765502390598195,
+        "literalWer": 7.501562442557259
+      }
+    }
+  }
+}

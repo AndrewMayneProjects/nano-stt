@@ -15,16 +15,16 @@ function save(name,contents,type){
   a.download=name;a.href=url;document.body.append(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),30000);
 }
-const inks={violet:'var(--violet)',cyan:'var(--cyan)',gray:'#ced1dd'};
+const inks={large:'var(--paper)',small:'var(--accent)',baseline:'#94948f'};
 function displayComparison({dataset,words,clips,comparisons,apps}){
   const [moonshine,aurora]=comparisons;
   $('moonshineSource').href=moonshine.url;
   $('auroraSource').href=aurora.url;
   const [small,large]=data.models;
   const systems=[
-    ...comparisons.map(r=>({...r,color:'gray',size:Number((r.bytes/1e6).toFixed(2))+' MB'})),
-    {...apps[0],name:'Nano STT',size:'1 MB',color:'violet',bytes:large.size,file:'Complete HTML app'},
-    {...apps[1],name:'Nano STT',size:'500 KB',color:'cyan',bytes:small.size,file:'Complete HTML app'}
+    ...comparisons.map(r=>({...r,color:'baseline',size:Number((r.bytes/1e6).toFixed(2))+' MB'})),
+    {...apps[0],name:'Nano STT',size:'1 MB',color:'large',bytes:large.size,file:'Complete HTML app'},
+    {...apps[1],name:'Nano STT',size:'500 KB',color:'small',bytes:small.size,file:'Complete HTML app'}
   ];
   const csv=[['System','File contents','File bytes','Dataset','Scoring','Speakers','Clips','Reference words','Word errors','Word error rate (%)','Build or decoding']];
   for(const p of data.charts.panels){
@@ -58,10 +58,10 @@ function displayComparison({dataset,words,clips,comparisons,apps}){
 displayComparison(data.charts);
 $('fileCounts').textContent='500K uses '+format(data.models[0].size)+' bytes. 1M uses '+format(data.models[1].size)+'.';
 const components=[
-  ['Audio model','#739fff','The audio model matches sounds to parts of words.'],
-  ['Language model','#78dfed','The language model uses the words so far to predict what comes next.'],
-  ['Spelling','#bd9dff','The decoder checks spellings against a list of words.'],
-  ['App & decoder','#f2db91','This includes the controls, the code that picks the transcript, and the license.']
+  ['Audio model','var(--paper)','The audio model matches sounds to parts of words.'],
+  ['Language model','var(--accent)','The language model uses the words so far to predict what comes next.'],
+  ['Spelling','#989790','The decoder checks spellings against a list of words.'],
+  ['App & decoder','#61615f','This includes the controls, the code that picks the transcript, and the license.']
 ];
 const sizeCaption=$('bytes').textContent;
 let selectedPart=null;

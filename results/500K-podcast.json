@@ -1,0 +1,52 @@
+{
+  "source": "Weird Things episode 26440, MP3 in R2",
+  "bytes": 99995098,
+  "duration_seconds": 4166.16,
+  "model": "Nano STT 500K",
+  "mode": "full search",
+  "recognizer_sha256": {
+    "worker.js": "b6c47b41bffaaca325134507b9847f883c20e1e489e17016322e1149acfcf5d4",
+    "http.js": "e6bfb9129e90726eddcd1ec6a52bcc1fb2e40cd15cc7fa2e9e37ec47795c16a6",
+    "assets/recognizer.js": "5d47fbf407d1a14cf5214c19a3a4a8aa6948fb6549e1ce085b5d4a6dc40b7b56",
+    "assets/worker.wasm": "70e4e68f210362e5a8a21bafa1a84cbd126112a80726950ee4dbe6e4babd71cc",
+    "assets/model.bin": "7b284bf7673a7b70d9b9ef335ee04a6abdfaaaa9185c7224e79be501a3a093ec"
+  },
+  "started_utc": "2026-12-22T17:33:42.072373+00:00",
+  "ended_utc": "2026-12-22T17:37:26.988919+00:00",
+  "wall_seconds": 224.916546,
+  "speed": 18.523137021675584,
+  "peak_parallel_requests": 20,
+  "mp3_frames": 173590,
+  "verified_audio_joins": 495,
+  "verified_sections": 496,
+  "empty_sections": 0,
+  "client_status_counts": {
+    "404": 4,
+    "503": 16,
+    "200": 496
+  },
+  "worker_incoming_requests": 512,
+  "recognition_calls": 512,
+  "r2_reads": 512,
+  "workers_usd_per_million_cpu_ms": 0.02,
+  "workers_usd_per_million_requests": 0.3,
+  "r2_usd_per_million_class_b_reads": 0.36,
+  "sampled_worker_cpu_s": {
+    "reader": 24.908045,
+    "recognizer": 2102.823111
+  },
+  "cpu_cost_usd": 0.04255462312,
+  "request_cost_usd": 0.0001536,
+  "r2_cost_usd": 0.00018432,
+  "estimated_cost_episode_usd": 0.042892543,
+  "estimated_cost_per_audio_hour_usd": 0.037063664,
+  "adjusted_check_per_audio_hour_usd": 0.036750962,
+  "reference_type": "Machine-generated transcript, no human ground truth",
+  "comparison": {
+    "machineReferenceWords": 13247,
+    "outputWords": 12636,
+    "editsVsMachine": 5205,
+    "machineDisagreementPct": 39.29191515060013,
+    "transcriptSHA256": "d024fa751a0b164b5c89fe9e76a1a58e17b12777fd1bb4dd1c862253bec982e3"
+  }
+}

@@ -24,6 +24,16 @@ The worker receives six length-prefixed fields. Each uses a little-endian 32-bit
 
 The loader decodes the binary data from a base-255 alphabet that excludes carriage returns, checks the payload hash and loads the worker. The HTML must be transferred without text conversion. [manifest.json](manifest.json) lists the file, worker, model and payload hashes. The build is pinned to these exact inputs. Editing the model or standalone app requires generating new shell lengths, digests and benchmark evidence.
 
+### File sizes in bytes
+
+| Component | 500K | 1M |
+|---|---:|---:|
+| Acoustic model and vocabulary | 379,346 | 533,923 |
+| Language model | 73,188 | 370,307 |
+| Spelling data | 21,790 | 59,064 |
+| Decoder, interface, license and packing | 25,537 | 35,853 |
+| **Total** | **499,861** | **999,147** |
+
 ## Recognition
 
 The browser converts input to 16 kHz mono. A quantized acoustic model scores word pieces at slightly different timing offsets. The decoder searches candidate sequences with a language model and spelling scores. The packaged 500K search can keep 320 candidates and 1M can keep 224. The comparison sends each recognizer the same recording and follows its own standalone split limits of 40 seconds and 32.75 seconds respectively. Longer recordings are cut near low-energy points.
