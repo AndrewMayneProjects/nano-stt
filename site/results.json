@@ -1,0 +1,219 @@
+{
+  "dataset": "LibriSpeech dev-clean",
+  "clips": 2703,
+  "words": 54402,
+  "comparisons": [
+    {
+      "name": "Moonshine Tiny Streaming",
+      "file": "English model files",
+      "bytes": 45398523,
+      "errors": 3063,
+      "url": "https://www.moonshine.ai/stt/"
+    },
+    {
+      "name": "AuroraASR-1M INT8",
+      "file": "INT8 weights",
+      "bytes": 1056232,
+      "errors": 6150,
+      "url": "https://huggingface.co/AuroraAI-Research/AuroraASR-1M"
+    }
+  ],
+  "apps": [
+    {
+      "sha256": "48b87ef0226441d35f371a84a92c7e057ab14b4f2b064cebd23027c204e62e22",
+      "errors": 2702,
+      "verified_sha256": "254dd810cc05f06a9225d50979c914a0066bbc8466810e805a764ae23ca13934"
+    },
+    {
+      "sha256": "131e84ab24c4aabe83dc53fc643381d4c3e57e5469db99937928caced8c0d0bc",
+      "errors": 3780,
+      "verified_sha256": "848f4a495bccc00548e73e4e66f2ddf3adb1b5996f88f16e3aa7ce18e02dec22"
+    }
+  ],
+  "panels": [
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "english",
+      "index": 0,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54798,
+      "errors": 2914
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "literal",
+      "index": 0,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54402,
+      "errors": 3063
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "english",
+      "index": 1,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54798,
+      "errors": 6189
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "literal",
+      "index": 1,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54402,
+      "errors": 6150
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "english",
+      "index": 2,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54798,
+      "errors": 2675
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "literal",
+      "index": 2,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54402,
+      "errors": 2702
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "english",
+      "index": 3,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54798,
+      "errors": 3784
+    },
+    {
+      "dataset": "LibriSpeech dev-clean",
+      "metric": "literal",
+      "index": 3,
+      "speakers": 40,
+      "clips": 2703,
+      "words": 54402,
+      "errors": 3780
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "english",
+      "index": 2,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 51528,
+      "errors": 7174
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "english",
+      "index": 0,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 51528,
+      "errors": 7180
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "literal",
+      "index": 2,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 50948,
+      "errors": 7168
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "literal",
+      "index": 0,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 50948,
+      "errors": 7273
+    },
+    {
+      "dataset": "AMI headset meetings",
+      "metric": "english",
+      "index": 2,
+      "speakers": 16,
+      "clips": 12643,
+      "words": 89562,
+      "errors": 45425
+    },
+    {
+      "dataset": "AMI headset meetings",
+      "metric": "english",
+      "index": 0,
+      "speakers": 16,
+      "clips": 12643,
+      "words": 89562,
+      "errors": 25836
+    },
+    {
+      "dataset": "AMI headset meetings",
+      "metric": "literal",
+      "index": 2,
+      "speakers": 16,
+      "clips": 12643,
+      "words": 89666,
+      "errors": 46101
+    },
+    {
+      "dataset": "AMI headset meetings",
+      "metric": "literal",
+      "index": 0,
+      "speakers": 16,
+      "clips": 12643,
+      "words": 89666,
+      "errors": 40261
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "english",
+      "index": 1,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 51528,
+      "errors": 11518
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "literal",
+      "index": 1,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 50948,
+      "errors": 11444
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "english",
+      "index": 3,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 51528,
+      "errors": 9307
+    },
+    {
+      "dataset": "LibriSpeech dev-other",
+      "metric": "literal",
+      "index": 3,
+      "speakers": 33,
+      "clips": 2864,
+      "words": 50948,
+      "errors": 9257
+    }
+  ],
+  "builds": [
+    "eightfollow75",
+    "viewMemoryLive"
+  ]
+}

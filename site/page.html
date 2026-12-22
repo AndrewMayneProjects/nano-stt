@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0d10">
+<title>Nano STT 500K &amp; 1M · Andrew Mayne</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e0e0f'/%3E%3Cpath d='M6 14v6m5-12v16m5-20v24m5-18v12m5-9v5' stroke='%2361d9f5' stroke-width='3'/%3E%3C/svg%3E">
+<style>@@style@@</style>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<linearGradient id="logoColor"><stop stop-color="#54deff"/><stop offset=".50" stop-color="#9590ff"/><stop offset="1" stop-color="#fe8ad2"/></linearGradient>
+<symbol id="logo" viewBox="0 0 36 32"><path d="M2 13v8m6-13v18m6-23v18m6-10v18m6-23v18m6-13v8" stroke="url(#logoColor)" stroke-width="3.5" stroke-linecap="round"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5L9 20l-6 1Zm10-10 5 5M4 15l5 5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-3 0h6"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8a1 1 0 0 1 1.5-.86l12 7.2a1 1 0 0 1 0 1.72l-12 7.2A1 1 0 0 1 7 19.2Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M4 9v6m4-9v12m4-15v18m4-14v10m4-7v4"/></symbol>
+</svg>
+<header>
+ <div class="wrap nav">
+  <a href="#top" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>Nano STT <small>by Andrew Mayne</small></a>
+  <nav aria-label="Sections"><a href="#listen">Compare</a><a href="#results">Benchmarks</a><a href="#sizes">File sizes</a><a href="#inside">How it works</a></nav>
+  <div class="actions">
+   <a href="#files" class="btn"><svg><use href="#down"/></svg>Download</a>
+   <button class="icon" id="notes" hidden aria-label="Review notes" title="Review notes"><svg><use href="#edit"/></svg><span>Notes</span></button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="listen" aria-labelledby="trytitle">
+  <div class="deck-head">
+   <h1 id="trytitle">Compare transcripts</h1>
+   <button id="browse" aria-haspopup="dialog"><span>Browse clips</span><svg><use href="#chevron"/></svg></button>
+   <button class="btn" id="switchAudio"><svg><use href="#mic"/></svg><span>Record or open a file</span></button>
+  </div>
+  <p class="direction" id="direction"></p>
+  <div id="ownActions" class="actions" hidden>
+   <button class="btn" id="record"><svg><use href="#mic"/></svg><span>Record</span></button>
+   <button class="btn" id="upload"><svg><use href="#up"/></svg>Choose audio file</button>
+   <input type="file" accept="audio/*,.flac,.m4a,.wav,.ogg" id="file" hidden>
+  </div>
+  <div id="sourceTitle" hidden></div>
+  <div class="transport" id="transport">
+   <button id="listenBtn" disabled><svg><use href="#play"/></svg><span>Play</span></button>
+   <div class="scrub">
+    <canvas id="wave"></canvas><input type="range" aria-label="Audio position" id="seek" step="0.001" min="0" max="1" value="0">
+   </div>
+   <div class="time"><span id="elapsed">0:00</span> / <span id="duration">0:00</span></div>
+   <div class="skip" id="skip"><button class="icon" id="prev" aria-label="Previous example"><svg><use href="#next"/></svg></button><span id="sampleLabel"></span><button id="nextBtn" aria-label="Next example">Next<svg><use href="#next"/></svg></button></div>
+  </div>
+  <div id="proceed" hidden><button class="btn" id="run">Transcribe</button></div>
+  <div id="notice" role="status" hidden></div>
+  <div id="outputs" hidden>
+   <div id="transcripts">
+    <div class="transcript"><strong><i></i>500 KB</strong><p id="line0"></p><span id="score0"></span><button class="icon" id="copy0" title="Copy transcript" aria-label="Copy 500 KB transcript" disabled><svg><use href="#copy"/></svg></button></div>
+    <div class="transcript"><strong><i></i>1 MB</strong><p id="line1"></p><span id="score1"></span><button class="icon" id="copy1" title="Copy transcript" aria-label="Copy 1 MB transcript" disabled><svg><use href="#copy"/></svg></button></div>
+   </div>
+   <div id="reference" class="transcript" role="status" hidden><strong>Reference</strong><p id="bookText"></p></div>
+   <div class="original" id="refRow" hidden><label for="ownRef">What you said</label><input id="ownRef" type="text" placeholder="Optional. Enter the words to check for errors." aria-label="Reference transcript"></div>
+  </div>
+  <div id="sampleFoot"><span id="clipCredit"></span><button id="reveal">Show transcripts</button></div>
+ </section>
+
+ <section id="results" aria-labelledby="scoresTitle">
+  <div class="result-pair">
+   <div>
+    <h2 id="scoresTitle">Word error rate</h2>
+    <p id="observation"></p>
+   </div>
+   <div class="figure">
+    <div class="choose"><select aria-label="Speech dataset" id="panel"><option value="LibriSpeech dev-clean">Clean reading</option><option value="LibriSpeech dev-other">Harder reading</option><option value="AMI headset meetings">Meetings</option></select><select id="metric" aria-label="Scoring"><option value="english">English normalized</option><option value="literal">Original scoring</option></select></div>
+    <div class="bar bar-heading"><span>System</span><span>File size</span><span>Word error rate ↓</span></div>
+    <div id="bars" aria-live="polite"></div>
+    <div class="fig-foot"><span id="corpus"></span><span>Lower is better</span></div>
+   </div>
+  </div>
+  <div class="comparisons">
+  <p id="studyNote" aria-live="polite"></p>
+  <details id="methods"><summary>How we measured accuracy</summary>
+   <p>For every clip we count words replaced, missed or added. The word error rate divides all those errors by the total reference word count. English scoring uses Whisper’s EnglishTextNormalizer on each reference and transcript. Original scoring retains the project’s separate word rules. The two totals can differ. On meetings, punctuation can raise the original score.</p>
+   <p>We used <a href="https://www.openslr.org/12/">LibriSpeech dev-clean</a> to select the apps. The other panels use reserved speakers. On dev-other, Nano STT 1 MB and Moonshine were six edits apart in 51,528 normalized words. On <a href="https://groups.inf.ed.ac.uk/ami/corpus/">AMI</a> we compared only those two systems, on pre-cut individual headset clips. Moonshine made fewer errors for all 16 participants.</p>
+   <p>The Nano sizes include all app code, weights, vocabulary and licenses. For <a id="auroraSource">Aurora</a> we count the INT8 weights. The clean set uses Aurora’s greedy decoder. The harder set uses the project’s two-offset decoder with beam width six. For <a id="moonshineSource">Moonshine</a> we count the eight standard English model files. None of these figures measure working memory. Both apps adapt <a href="https://huggingface.co/AuroraAI-Research/AuroraASR-1M">AuroraASR-1M</a> and use their own decoding.</p>
+   <button id="csv"><svg><use href="#down"/></svg>Download results as CSV</button>
+  </details>
+  </div>
+ </section>
+
+ <section id="sizes" aria-labelledby="sizeTitle">
+  <div class="size-heading"><h2 id="sizeTitle">File sizes</h2><span>Select a color for details</span></div>
+  <p class="size-intro"><span id="fileCounts"></span> The bars include the HTML, decoder and license.</p>
+  <div id="parts" aria-label="File sizes by component"></div>
+  <div id="legend" role="group" aria-label="Compare components"></div>
+  <p id="bytes" aria-live="polite">The language model takes up 370 KB in the 1 MB app and 73 KB in the 500 KB app. That accounts for 297 KB of the difference.</p>
+ </section>
+
+ <section id="inside" class="chapter">
+  <h2>Morning or mourning?</h2>
+  <p class="summary">“Morning” and “mourning” sound alike. The words around them tell you which spelling makes sense.</p>
+  <blockquote>“Cosette was no longer in rags. She was in <strong>mourning</strong>.”</blockquote>
+  <p class="summary">The 1 MB app got the last word right. The 500 KB app wrote “morning.” Here are the two spellings broken into the pieces Nano STT uses.</p>
+  <div class="pieces" aria-label="Last word of each saved transcript">
+   <div><b>1 MB</b><span>m</span><strong>our</strong><span>n</span><span>ing</span><em>mourning</em></div>
+   <div><b>500 KB</b><span>m</span><strong>or</strong><span>n</span><span>ing</span><em>morning</em></div>
+  </div>
+  <button class="inline-play" id="cosette"><svg><use href="#play"/></svg>Listen and compare the transcripts</button>
+  <div class="steps">
+   <div><svg viewBox="0 0 160 48" aria-hidden="true" id="signal"></svg><h3>Audio model</h3><p>For each brief stretch of sound, the audio model scores the parts of words it might be hearing.</p></div>
+   <div><svg viewBox="0 0 160 48" aria-hidden="true"><path d="M3 24h20L47 8h90M23 24h114M23 24l24 16h53" class="dim"/><path d="M3 24h20L47 8h90"/><g class="nodes"><circle cx="23" cy="24" r="3"/><circle cx="78" cy="8" r="3"/><circle cx="137" cy="8" r="3"/><circle cx="78" cy="24" r="3" class="dim"/><circle cx="100" cy="40" r="3" class="dim"/></g></svg><h3>Language model</h3><p>We trained the language model on books and speech transcripts. Given “she was in” and the start of the next word, it estimates how likely each next piece is.</p></div>
+   <div><svg viewBox="0 0 160 48" aria-hidden="true"><path d="M4 9h119M4 24h80M4 39h105" class="dim"/><path d="M4 9h119M4 24h80M4 39h55M127 30l7 7 17-20" stroke-width="3"/></svg><h3>Decoder</h3><p>The decoder combines the sound and language scores and checks spelling. It keeps several readings alive so a later word can change an earlier choice.</p></div>
+  </div>
+  <article class="finding" id="language">
+   <h3>How does a tiny model know so many words?</h3>
+   <div>
+    <p>Both apps start with just 256 symbols. Some represent a single letter. Others stand for common combinations like “ing” or entire words like “she.” By combining those pieces, Nano STT can spell a word it’s never seen before.</p>
+    <p>After “she was in,” the language model can favor “mourning.” After “early in the,” it can favor “morning.” The audio model and the language model both contribute to the score as each word takes shape.</p>
+   </div>
+  </article>
+  <article class="finding" id="build1M">
+   <h3>How we built the <span>1 MB</span> app</h3>
+   <div>
+    <p>We spend 534 KB on the audio model and its vocabulary. We run it eight times with small changes to the timing. A sound that falls on the edge of one time window can land in the middle of another.</p>
+    <p>We gave the language model 370 KB. During training we showed it competing transcripts and rewarded choices with fewer word errors. The decoder can keep up to 224 possible transcripts in play at once.</p>
+   </div>
+  </article>
+  <article class="finding" id="build500K">
+   <h3>How we built the <span>500 KB</span> app</h3>
+   <div>
+    <p>The audio model and vocabulary take 379 KB. We rounded its weights during training so it could learn to work with lower precision. That leaves about 120 KB for the language model, spelling checks and the rest of the app.</p>
+    <p>We trained the 73 KB language model to imitate a larger model’s predictions. Only the smaller model ships. It uses the same three layers twice, so it can do six layers’ worth of work while storing three sets of weights. Its decoder tracks up to 320 possible transcripts.</p>
+   </div>
+  </article>
+ </section>
+
+ <section id="files" class="chapter">
+  <h2>Standalone files</h2>
+  <p class="summary">Each file opens offline in a browser. Keep the files in their original binary format.</p>
+  <div class="downloads">
+   <button class="btn" id="get0"><svg><use href="#down"/></svg>Nano STT 500 KB<small></small></button>
+   <button class="btn" id="get1"><svg><use href="#down"/></svg>Nano STT 1 MB<small></small></button>
+  </div>
+  <p class="fine" id="audioSize">Both builds require WebAssembly SIMD. File size and working memory are separate measurements.</p>
+
+ </section>
+ <footer>
+  <p>Nano STT · Andrew Mayne<br>Audio and references from <a href="https://www.openslr.org/12/">LibriSpeech</a> by Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur, 2015 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Audio converted from FLAC to 16 kHz, 16-bit mono PCM. We added punctuation to the clip list. The transcripts use the original lowercase format.</p>
+  <button id="credits">Licenses &amp; clip IDs</button><a href="#top">Back to top ↑</a>
+ </footer>
+</main>
+<dialog id="clipPicker" aria-labelledby="pickerTitle">
+ <div class="dialog-head"><h2 id="pickerTitle">Audio examples</h2><button class="icon" aria-label="Close clip list" data-close><svg><use href="#close"/></svg></button></div>
+ <input type="search" id="clipSearch" placeholder="Search the book text or reader number" aria-label="Search the book text or reader number" autocomplete="off">
+ <p id="clipCount" role="status"></p>
+ <div id="clipList"></div>
+</dialog>
+<dialog id="review">
+ <div class="dialog-head"><h2>Review notes</h2><button class="icon" aria-label="Close notes" data-close><svg><use href="#close"/></svg></button></div>
+ <label>Section<select id="section"><option>Audio examples</option><option>Benchmarks</option><option>App sizes</option><option>How it works</option><option>Downloads</option><option>General</option></select></label>
+ <textarea id="note" placeholder="What would you change?" aria-label="Notes for this section"></textarea>
+ <div class="dialog-foot"><span id="saveStatus" role="status">Saved in this browser</span><button class="btn" id="export"><svg><use href="#down"/></svg>Export notes</button></div>
+</dialog>
+<dialog id="licensing"><div class="dialog-head"><h2>Licenses &amp; clip IDs</h2><button class="icon" aria-label="Close licenses" data-close><svg><use href="#close"/></svg></button></div><p class="fine">Built on <a href="https://huggingface.co/AuroraAI-Research/AuroraASR-1M">AuroraASR-1M</a> by AuroraAI Research, adapted under Apache 2.0.</p><pre></pre></dialog>
+<noscript>Enable JavaScript to play the clips and download the apps.</noscript>
+<script type="application/json" id="bundle">@@data@@</script>
+<script>@@js@@</script>
+</body></html>

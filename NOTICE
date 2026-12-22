@@ -1,0 +1,31 @@
+Nano STT 500K and Nano STT 1M
+Andrew Mayne
+
+The acoustic models, tokenizer and portions of the recognition implementation
+adapt AuroraASR-1M by AuroraAI Research, revision
+cd307b54b4d666d6ad7dc982a7a58a96d6e7f942.
+https://huggingface.co/AuroraAI-Research/AuroraASR-1M
+Changes include quantization-aware training, distillation, compressed weights,
+language modeling, spelling data, decoding and browser packaging.
+The Apache License, Version 2.0 is included in LICENSE and in each app.
+
+LibriSpeech ASR corpus (2015), Vassil Panayotov, Guoguo Chen, Daniel Povey
+and Sanjeev Khudanpur. https://www.openslr.org/12/
+Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+The project uses speech and text for training, spelling data and evaluation.
+The 48 dev-clean examples are decoded to 16 kHz mono PCM. Titles include
+added punctuation. Evaluation strings have been normalized. Clip IDs are
+included in the comparison and result data.
+
+Language training also used LibriSpeech language modeling text from
+https://www.openslr.org/11/ and speech training used Wav2Vec2 teacher targets.
+
+AMI Meeting Corpus, University of Edinburgh and collaborators.
+https://groups.inf.ed.ac.uk/ami/corpus/
+https://groups.inf.ed.ac.uk/ami/corpus/license.shtml
+CC BY 4.0. Only measurements are included here.
+
+Inter and Space Grotesk are included with SIL Open Font License 1.1
+notices in site/fonts/inter.txt and site/fonts/spacegrotesk.txt.
+Moonshine and external Aurora baseline weights are not included.

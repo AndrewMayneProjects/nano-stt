@@ -1,0 +1,7 @@
+* -text
+apps/*.html binary
+*.bin binary
+*.woff2 binary
+*.wasm binary
+*.gz binary
+docs/index.html -diff

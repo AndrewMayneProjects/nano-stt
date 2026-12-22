@@ -1,0 +1,46 @@
+{
+  "500K": {
+    "build": "viewMemoryLive",
+    "bytes": 499861,
+    "sha256": "131e84ab24c4aabe83dc53fc643381d4c3e57e5469db99937928caced8c0d0bc",
+    "worker_sha256": "707d2cc0457e4383ae8e77eae45569156a553291eedbe95715373b2babd426f8",
+    "payload": "e8a828b11ed020e791acec0a0b83314001228dea690d91b2fba9eb945b057d2d",
+    "block": 1412,
+    "start": 246,
+    "length": 498153,
+    "app": 11647,
+    "voice": 482679,
+    "license_iterations": 12,
+    "limit": 640000,
+    "parts": [
+      379346,
+      73188,
+      21790,
+      25537
+    ],
+    "verified_sha256": "848f4a495bccc00548e73e4e66f2ddf3adb1b5996f88f16e3aa7ce18e02dec22",
+    "voice_sha256": "96579aa9480752b2fafa31d3696dd34d1ac65ec4c69cb974eecddac181c006ee"
+  },
+  "1M": {
+    "build": "eightfollow75",
+    "bytes": 999147,
+    "sha256": "48b87ef0226441d35f371a84a92c7e057ab14b4f2b064cebd23027c204e62e22",
+    "worker_sha256": "4a546741114cb1f0eadc2aed14d9adc6620444c9c9c16221cec9f35617969a66",
+    "payload": "8990d82af0ff6428ef254b40368666204072bd0f4e675c4122addf60484a6909",
+    "block": 1415,
+    "start": 1786,
+    "length": 996633,
+    "app": 12783,
+    "voice": 980023,
+    "license_iterations": 12,
+    "limit": 524000,
+    "parts": [
+      533923,
+      370307,
+      59064,
+      35853
+    ],
+    "verified_sha256": "254dd810cc05f06a9225d50979c914a0066bbc8466810e805a764ae23ca13934",
+    "voice_sha256": "63ff95a37c77738d5176a4f5fb69477f550ddfb3bbdfbf281a447dda3eb6c500"
+  }
+}

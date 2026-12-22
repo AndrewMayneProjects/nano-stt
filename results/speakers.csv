@@ -1,0 +1,99 @@
+Dataset,Speaker,Scoring,Clips,Words,Nano STT 500K,Nano STT 1M,Moonshine Tiny Streaming,Aurora INT8
+LibriSpeech dev-other,116,english,101,1696,283,202,147,358
+LibriSpeech dev-other,116,literal,101,1691,282,203,147,360
+LibriSpeech dev-other,1255,english,108,1669,170,128,111,245
+LibriSpeech dev-other,1255,literal,108,1653,176,138,116,248
+LibriSpeech dev-other,1585,english,72,1574,471,420,366,598
+LibriSpeech dev-other,1585,literal,72,1584,471,415,369,589
+LibriSpeech dev-other,1630,english,87,1416,298,211,187,347
+LibriSpeech dev-other,1630,literal,87,1413,299,212,189,349
+LibriSpeech dev-other,1650,english,92,1516,646,562,508,742
+LibriSpeech dev-other,1650,literal,92,1493,639,551,503,736
+LibriSpeech dev-other,1651,english,33,659,50,29,56,80
+LibriSpeech dev-other,1651,literal,33,656,51,29,59,79
+LibriSpeech dev-other,1686,english,99,1668,301,216,277,373
+LibriSpeech dev-other,1686,literal,99,1662,301,218,291,371
+LibriSpeech dev-other,1701,english,88,1639,275,226,187,352
+LibriSpeech dev-other,1701,literal,88,1613,275,223,186,351
+LibriSpeech dev-other,2506,english,72,1309,320,259,284,386
+LibriSpeech dev-other,2506,literal,72,1295,321,258,282,386
+LibriSpeech dev-other,3660,english,104,1881,279,210,178,351
+LibriSpeech dev-other,3660,literal,104,1879,277,211,178,346
+LibriSpeech dev-other,3663,english,63,1410,170,132,103,208
+LibriSpeech dev-other,3663,literal,63,1411,169,134,106,207
+LibriSpeech dev-other,3915,english,68,1883,162,117,124,211
+LibriSpeech dev-other,3915,literal,68,1877,163,120,130,213
+LibriSpeech dev-other,4153,english,86,1703,359,267,203,458
+LibriSpeech dev-other,4153,literal,86,1672,356,264,200,451
+LibriSpeech dev-other,4323,english,115,2114,148,97,180,241
+LibriSpeech dev-other,4323,literal,115,2056,149,97,191,237
+LibriSpeech dev-other,4515,english,115,1494,192,120,126,225
+LibriSpeech dev-other,4515,literal,115,1473,192,119,126,224
+LibriSpeech dev-other,4570,english,55,1266,157,101,93,187
+LibriSpeech dev-other,4570,literal,55,1253,154,99,92,185
+LibriSpeech dev-other,4572,english,71,1393,526,444,373,598
+LibriSpeech dev-other,4572,literal,71,1374,514,439,370,588
+LibriSpeech dev-other,4831,english,87,2149,241,166,198,286
+LibriSpeech dev-other,4831,literal,87,2110,240,166,199,282
+LibriSpeech dev-other,5543,english,107,1589,282,216,303,332
+LibriSpeech dev-other,5543,literal,107,1548,288,226,313,336
+LibriSpeech dev-other,5849,english,98,1733,236,188,202,321
+LibriSpeech dev-other,5849,literal,98,1721,241,192,224,320
+LibriSpeech dev-other,6123,english,88,1622,329,258,255,389
+LibriSpeech dev-other,6123,literal,88,1607,324,253,264,383
+LibriSpeech dev-other,6267,english,93,1427,293,204,246,403
+LibriSpeech dev-other,6267,literal,93,1409,292,206,250,396
+LibriSpeech dev-other,6455,english,98,1457,453,349,367,600
+LibriSpeech dev-other,6455,literal,98,1430,443,341,370,591
+LibriSpeech dev-other,6467,english,97,1625,515,407,357,576
+LibriSpeech dev-other,6467,literal,97,1603,505,398,356,566
+LibriSpeech dev-other,6599,english,24,551,48,32,29,62
+LibriSpeech dev-other,6599,literal,24,556,46,30,27,60
+LibriSpeech dev-other,6841,english,126,2068,394,299,228,480
+LibriSpeech dev-other,6841,literal,126,2026,387,297,234,478
+LibriSpeech dev-other,700,english,126,1807,281,211,172,355
+LibriSpeech dev-other,700,literal,126,1750,278,215,179,350
+LibriSpeech dev-other,7601,english,50,1305,84,57,128,110
+LibriSpeech dev-other,7601,literal,50,1298,90,65,136,116
+LibriSpeech dev-other,7641,english,90,1889,231,175,183,294
+LibriSpeech dev-other,7641,literal,90,1882,231,178,184,296
+LibriSpeech dev-other,7697,english,91,1912,463,386,467,552
+LibriSpeech dev-other,7697,literal,91,1910,460,386,463,553
+LibriSpeech dev-other,8173,english,61,1000,68,45,84,83
+LibriSpeech dev-other,8173,literal,61,994,68,45,85,83
+LibriSpeech dev-other,8254,english,123,1963,452,335,344,551
+LibriSpeech dev-other,8254,literal,123,1916,442,331,338,547
+LibriSpeech dev-other,8288,english,76,1141,130,105,114,164
+LibriSpeech dev-other,8288,literal,76,1133,133,109,116,167
+AMI headset meetings,FEE013,english,787,6654,,2734,1182,
+AMI headset meetings,FEE013,literal,787,6533,,2692,2286,
+AMI headset meetings,FEE016,english,767,6829,,2653,1975,
+AMI headset meetings,FEE016,literal,767,6765,,2724,2780,
+AMI headset meetings,FEO070,english,622,2965,,1939,1305,
+AMI headset meetings,FEO070,literal,622,2865,,1891,1740,
+AMI headset meetings,FEO072,english,1361,9587,,4966,2807,
+AMI headset meetings,FEO072,literal,1361,9366,,4947,4416,
+AMI headset meetings,FIE088,english,657,5259,,1839,914,
+AMI headset meetings,FIE088,literal,657,5495,,1953,2026,
+AMI headset meetings,FIO084,english,492,3853,,2060,994,
+AMI headset meetings,FIO084,literal,492,4135,,2205,1744,
+AMI headset meetings,FIO087,english,364,2645,,1187,652,
+AMI headset meetings,FIO087,literal,364,2752,,1263,1034,
+AMI headset meetings,FIO089,english,565,4970,,1774,980,
+AMI headset meetings,FIO089,literal,565,4957,,1876,1811,
+AMI headset meetings,MEE014,english,643,6198,,3160,1519,
+AMI headset meetings,MEE014,literal,643,6075,,3113,2419,
+AMI headset meetings,MEE071,english,1240,9556,,6423,4343,
+AMI headset meetings,MEE071,literal,1240,9169,,6194,5298,
+AMI headset meetings,MEE073,english,1900,11107,,6640,3714,
+AMI headset meetings,MEE073,literal,1900,10846,,6573,5519,
+AMI headset meetings,MEO015,english,469,3248,,1783,977,
+AMI headset meetings,MEO015,literal,469,3306,,1838,1424,
+AMI headset meetings,MTD0010ID,english,270,1892,,762,402,
+AMI headset meetings,MTD0010ID,literal,270,1858,,781,687,
+AMI headset meetings,MTD009PM,english,1266,8117,,3990,2059,
+AMI headset meetings,MTD009PM,literal,1266,8166,,4136,3443,
+AMI headset meetings,MTD011UID,english,588,2232,,1750,1021,
+AMI headset meetings,MTD011UID,literal,588,2885,,2133,2008,
+AMI headset meetings,MTD012ME,english,652,4450,,1765,992,
+AMI headset meetings,MTD012ME,literal,652,4493,,1782,1626,

@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta charset=windows-1252><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Nano STT &middot; 1 MB</title>
+<body style="margin:0;background:#101215;color:#f5f5f6"><p id=status style="padding:4vh 5vw;font:16px system-ui">Opening Nano STT&hellip;</p>
+<script>
+onload=async()=>{try{
+const s=document.getElementById('data').textContent,D=Uint8Array,B=new D(996633),m={},url=v=>new Promise(r=>{let f=new FileReader;f.onload=()=>r(f.result);f.readAsDataURL(new Blob([v]))});
+let j=0,b=new DataView(B.buffer);
+for(let c of new TextDecoder('windows-1252').decode(D.from({length:256},(_,i)=>i)))if(c!='\r')m[c]=j++;m['\ufffd']=0;
+if(j!=255||m['\0']!==0)throw Error();
+for(let i=0,p=0;p<B.length;){
+ let k=Math.min(1415,B.length-p),x=0n;
+ for(let r=k+1,y=0;r--;){y=y*255+m[s[i++]];if(!(r%6)){x=x*274941996890625n+BigInt(y);y=0}}for(;k>=4;k-=4){b.setUint32(p,Number(x&4294967295n),true);p+=4;x>>=32n}
+ while(k--){B[p++]=Number(x&255n);x>>=8n}
+}
+if(Array.from(new D(await crypto.subtle.digest('SHA-256',B)),x=>x.toString(16).padStart(2,'0')).join('')!='8990d82af0ff6428ef254b40368666204072bd0f4e675c4122addf60484a6909')throw Error();
+const [h,a,w]=(await new Response(new Blob([B.subarray(0,12783)]).stream().pipeThrough(new DecompressionStream('gzip'))).text()).split('\0');
+document.body.innerHTML=h;
+new Function('source','V','L',a.replace("new URL('voice.bin',location.href).href","V").replace("'license.bin'","L").replace(/const url=.*?;/,'const url=s=>"data:text/javascript,"+encodeURIComponent(s);'))(w,await url(B.subarray(12783,992806)),await url(B.subarray(992806)))
+}catch{document.body.textContent='Open an unmodified copy of Nano STT in a current browser.'}}
+</script><script type=application/octet-stream id=data>@@PAYLOAD@@</script></body></html>
